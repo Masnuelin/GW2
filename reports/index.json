@@ -1,8 +1,43 @@
 {
   "colorPalette": "electric-blue",
+  "axiTheme": "default",
+  "glass": false,
   "glassSurfaces": false,
-  "glassmorphic": false,
+  "generator": {
+    "app": "axibridge",
+    "version": "3.25.0"
+  },
   "entries": [
+    {
+      "id": "20261201-210348-bkv2",
+      "title": "Masnuelinx, Masnuelinxn",
+      "commanders": [
+        "Masnuelinx",
+        "Masnuelinxn"
+      ],
+      "guild": {
+        "id": "6C45F3C8-F21C-EF11-81AB-8B4A188BDE13",
+        "name": "Dolyak Sanctuary",
+        "tag": "YaK"
+      },
+      "dateStart": "2026-12-01T21:03:48.000Z",
+      "dateEnd": "2026-12-01T22:56:02.312Z",
+      "dateLabel": "1/12/2026, 21:03:48 - 1/12/2026, 22:56:02",
+      "url": "https://Masnuelin.github.io/GW2/?report=20261201-210348-bkv2",
+      "publishedBy": "Masnuelin",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 31,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 27
+      }
+    },
     {
       "id": "20261129-212050-fsj9",
       "title": "Masnuelinx",
