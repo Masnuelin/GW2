@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261223-211604-4khk",
+      "title": "Masnuelinx",
+      "commanders": [
+        "Masnuelinx"
+      ],
+      "guild": {
+        "id": "6C45F3C8-F21C-EF11-81AB-8B4A188BDE13",
+        "name": "Dolyak Sanctuary",
+        "tag": "YaK"
+      },
+      "dateStart": "2026-12-23T21:16:04.000Z",
+      "dateEnd": "2026-12-23T22:52:40.216Z",
+      "dateLabel": "23/12/2026, 21:16:04 - 23/12/2026, 22:52:40",
+      "url": "https://Masnuelin.github.io/GW2/?report=20261223-211604-4khk",
+      "publishedBy": "Masnuelin",
+      "summary": {
+        "borderlandsPct": 0.13043478260869565,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261222-210911-d172",
       "title": "Masnuelinx",
       "commanders": [
